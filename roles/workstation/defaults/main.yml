@@ -22,12 +22,12 @@ flatpak_remotes:
 flatpak_install:
     # System ------------------------------------- #
     - name: com.github.tchx84.Flatseal # FlatSeal: Manage Flatpak permissions
-    - name: com.mattjakeman.ExtensionManager # Gnome Extensions.
-    - name: org.gnome.World.PikaBackup # Backup: Pika backup tool.
+    - name: org.freedesktop.Platform.amd.amf # Drivers for AMD.
+    - name: org.freedesktop.Platform.codecs-extra # Codecs.
     # Web Browsers ------------------------------------- #
     - name: org.mozilla.firefox # Web Browser: Firefox
-    #- name: com.google.Chrome # Web Browser: Google Chrome
     - name: org.chromium.Chromium # Web Browser: Chromium
+    - name: org.chromium.Chromium.Codecs # Codecs for Chromium.
     # Productivity / Office ------------------------------------- #
     - name: md.obsidian.Obsidian # Obsidian: Note taking app.
     - name: org.libreoffice.LibreOffice # Libre Office: Office suit.
@@ -38,11 +38,16 @@ flatpak_install:
     - name: com.github.PintaProject.Pinta # Pinta: Image editor (no step tool).
     - name: org.ksnip.ksnip # Ksnip: Screenshot markup tool (no step tool, but has better features than Gradia).
     # Coding ------------------------------------- #
-    #- name: org.kde.kate # Kate: Code
     - name: com.visualstudio.code # Visual Studio Code: https://github.com/flathub/com.visualstudio.code # host-spawn
     # Media ------------------------------------- #
     - name: org.videolan.VLC # VLC: Media player
     - name: org.freedesktop.Platform.ffmpeg-full # VLC dependency for codecs.
     - name: com.spotify.Client # Spotify: Music streaming.
+    - name: de.haeckerfelix.Shortwave # Live radio station streaming.
+    # 3D Printing and Design ------------------------------------- #
+    - name: org.freecad.FreeCAD # FreeCAD for technical drawing.
+    - name: com.bambulab.BambuStudio # Software (slicer) for Bambu 3D printer.
     # Misc ------------------------------------- #
+    - name: com.mattjakeman.ExtensionManager # Gnome Extensions.
+    - name: org.gnome.World.PikaBackup # Backup: Pika backup tool.
     #- name: com.valvesoftware.Steam # Steam: Game manager # Favour repo version.
